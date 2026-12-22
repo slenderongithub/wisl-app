@@ -37,17 +37,18 @@
   "builds": {
     "mac": {
       "url": "https://github.com/slenderongithub/wisl-app/releases/download/v0.2.0/wisl-0.2.0-mac.zip",
-      "sha256": "10565a38dff4b2a1bf453fd033a93c08c6893aa15b2aec5031ced1c93c12b211"
+      "sha256": "0b9259d5dc46395666fcb0625e97529bb8e6818fc4ff43e132a485b69d1dbb7e"
     }
   },
   "notes": [
-    "wisl now updates itself",
-    "wisl Cloud: speech to text on a server, with nothing to download",
-    "Speak a thought from any app with one shortcut",
-    "The speech model downloads on this Mac, and you can switch between it and wisl Cloud any time",
-    "Type 1. or - and a list starts; Return and Shift+Return add items",
-    "Drag a block to the top or bottom of a note and the page scrolls with it",
-    "Notes are cards of one size, tags are easier to see in light mode, and New folder opens and folds smoothly",
-    "Settings → About has a Report a problem button"
-  ]
+    "Speak a thought from any app with one shortcut, and wisl files it into your notes",
+    "Turn speech into text on this Mac, free and offline, or with wisl Cloud and nothing to download",
+    "Start talking as soon as you press: the microphone no longer waits for the chime",
+    "A recording left running asks \"Still listening?\", and a cloud one that fails can be tried again",
+    "One undo for the whole note, and a click puts the cursor on the word you clicked",
+    "Return in Search opens the first note; Command and Return asks wisl",
+    "Downloads can be cancelled and say how long is left",
+    "Lighter on battery and memory, above all while you use another app"
+  ],
+  "signed_at": 1797972395
 }
