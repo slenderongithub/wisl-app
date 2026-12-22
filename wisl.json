@@ -1,6 +1,6 @@
 {
   "version": "0.2.0",
-  "download": "https://github.com/slenderongithub/lisn-app/releases/latest",
+  "download": "https://github.com/slenderongithub/wisl-app/releases/latest",
   "cloud": {
     "server": "https://wisl.shubhadeep.me",
     "offer": null,
@@ -36,17 +36,18 @@
   },
   "builds": {
     "mac": {
-      "url": "https://github.com/slenderongithub/lisn-app/releases/download/v0.2.0/wisl-0.2.0-mac.zip",
-      "sha256": "318a2bf6e2501d9ed72bd88b1991d25f09d9b3e578ec71cc486517cbe382d7a3"
+      "url": "https://github.com/slenderongithub/wisl-app/releases/download/v0.2.0/wisl-0.2.0-mac.zip",
+      "sha256": "10565a38dff4b2a1bf453fd033a93c08c6893aa15b2aec5031ced1c93c12b211"
     }
   },
   "notes": [
     "wisl now updates itself",
     "wisl Cloud: speech to text on a server, with nothing to download",
     "Speak a thought from any app with one shortcut",
-    "Settings has Auto, Light and Dark, with a reveal between them",
-    "Settings pages fit the window; the Betta canvas leads the gallery",
-    "A new first run, and each plan arrives on its own wave",
-    "The graph is easier to read with many notes, and runs under the nav"
+    "The speech model downloads on this Mac, and you can switch between it and wisl Cloud any time",
+    "Type 1. or - and a list starts; Return and Shift+Return add items",
+    "Drag a block to the top or bottom of a note and the page scrolls with it",
+    "Notes are cards of one size, tags are easier to see in light mode, and New folder opens and folds smoothly",
+    "Settings → About has a Report a problem button"
   ]
 }
