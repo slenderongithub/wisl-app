@@ -124,7 +124,7 @@ wisl was called lisn until December 2026. Release 0.1.0 and its film still carry
 ## Checksums
 
 ```
-bfb49f5c825d95a1859cb420f5de96b7ad1d0f8a47a3f4c0b5f808cc192c2013  wisl-0.2.0.dmg
+1356f5d3418f175408f0d7f491d730ac1c129333cf5767af8aa78bfefae4e66d  wisl-0.2.0.dmg
 ```
 
 Check on a Mac with `shasum -a 256 wisl-0.2.0.dmg`.
